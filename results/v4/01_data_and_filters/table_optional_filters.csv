@@ -1,0 +1,4 @@
+filter (main analysis only),n_main,n_pass,pct_removed
+|ground - reference DEM| <= 10 m,700657,689468,1.5969297388022996
+elevation_bias_flag = 0,700657,700657,0.0
+both,700657,689468,1.5969297388022996

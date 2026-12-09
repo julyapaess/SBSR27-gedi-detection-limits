@@ -1,0 +1,10 @@
+GPW_GEDI_pairs*/
+cache/
+output_sbsr/
+*.pkl.gz
+*.parquet
+footprints_gis*.csv
+residuals_gis*.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

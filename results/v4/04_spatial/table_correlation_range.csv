@@ -1,0 +1,10 @@
+variable,veg_class,range_km,range_km_weak,range_km_min100
+det_anom,Grassland,110,110,110.0
+det_anom,Pasture,110,70,70.0
+det_anom,Wetland,110,110,110.0
+exceed,Flooded Savanna,0,110,
+exceed,Forest Formation,110,110,110.0
+exceed,Grassland,160,110,160.0
+exceed,Pasture,160,110,110.0
+exceed,Savanna Formation,160,110,160.0
+exceed,Wetland,110,110,70.0

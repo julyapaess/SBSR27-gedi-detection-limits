@@ -1,0 +1,7 @@
+variable,veg_class,n_cells,I_k8,p
+det_anom,Grassland,250,0.47063749772680225,0.001
+det_anom,Pasture,192,0.21086804411289456,0.001
+det_anom,Wetland,182,0.4944084294689736,0.001
+exceed,Savanna Formation,244,0.45151099748368234,0.001
+exceed,Flooded Savanna,36,0.10216142717893739,0.038
+exceed,Forest Formation,219,0.4115464734791063,0.001

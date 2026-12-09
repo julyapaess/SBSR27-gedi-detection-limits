@@ -1,0 +1,21 @@
+veg_class,factor,diff_detection_pp,gpw_bins
+Grassland,heterogeneous window (sigma GPW above median of its GPW bin),12.348502440814919,14
+Grassland,power beam (vs coverage),-19.432121773698107,13
+Grassland,algorithm 2 (vs algorithm 1),26.785029634673652,13
+Grassland,burned in the same year,-4.481265877500889,10
+Pasture,heterogeneous window (sigma GPW above median of its GPW bin),15.372271794254974,8
+Pasture,power beam (vs coverage),-18.706651786273458,7
+Pasture,algorithm 2 (vs algorithm 1),30.24120027479792,7
+Pasture,burned in the same year,6.293905786285274,3
+Wetland,heterogeneous window (sigma GPW above median of its GPW bin),4.4400662109026054,9
+Wetland,power beam (vs coverage),-15.608846210344904,8
+Wetland,algorithm 2 (vs algorithm 1),34.749835269817375,9
+Wetland,burned in the same year,-6.062474592819413,6
+Savanna Formation,heterogeneous window (sigma GPW above median of its GPW bin),0.8467581162185979,14
+Savanna Formation,power beam (vs coverage),-3.7344487769873416,12
+Savanna Formation,algorithm 2 (vs algorithm 1),6.691974806284611,11
+Savanna Formation,burned in the same year,1.257014748497223,9
+Forest Formation,heterogeneous window (sigma GPW above median of its GPW bin),0.1192829519123868,16
+Forest Formation,power beam (vs coverage),-0.888837894439423,16
+Forest Formation,algorithm 2 (vs algorithm 1),2.9785448502064367,16
+Forest Formation,burned in the same year,1.3053718716372924,10

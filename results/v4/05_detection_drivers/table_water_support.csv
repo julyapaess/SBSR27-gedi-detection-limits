@@ -1,0 +1,8 @@
+veg_class,n,n_water_in_month,n_water_any_month,pct_water_in_month
+Grassland,319829,19,143,0.005940674547961567
+Pasture,92741,1,72,0.0010782717460454383
+Wetland,49904,3,97,0.006011542160949022
+Savanna Formation,141145,0,16,0.0
+Flooded Savanna,3878,0,19,0.0
+Forest Formation,63882,0,6,0.0
+River/Lake,24255,6468,16300,26.666666666666668

@@ -1,0 +1,7 @@
+veg_class,factor,diff_detection_pp,gpw_bins,share_with_factor
+Grassland,flooded at the shot,,0,5.748728812341371e-05
+Grassland,water >= 6 months per year,,0,3.1618008467877544e-05
+Pasture,flooded at the shot,,0,9.438325263565232e-06
+Pasture,water >= 6 months per year,,0,0.0
+Wetland,flooded at the shot,,0,0.0001057343248863356
+Wetland,water >= 6 months per year,,0,0.0

@@ -1,0 +1,15 @@
+variable,compared,categories,dissimilarity_pct
+veg_class,raw vs usable,16,10.285236736485189
+veg_class,raw vs main,16,9.513510973897304
+class_gpw,raw vs usable,49,6.782691142670933
+class_gpw,raw vs main,49,9.712686753077307
+month,raw vs usable,12,11.564523934387678
+month,raw vs main,12,11.424403928303894
+year,raw vs usable,4,6.595318852450639
+year,raw vs main,4,5.184875306375899
+selected_algorithm,raw vs usable,2,16.278750638298582
+selected_algorithm,raw vs main,2,21.806759022364872
+beam_type,raw vs usable,2,22.28809581971757
+beam_type,raw vs main,2,50.04979617518801
+block1,raw vs usable,30,8.631140440959465
+block1,raw vs main,30,8.1567488599666

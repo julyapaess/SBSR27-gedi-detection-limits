@@ -1,0 +1,88 @@
+{
+ "cache": {
+  "columns": [
+   ".geo",
+   "GPW",
+   "GPW_mean",
+   "GPW_stdDev",
+   "agua_freq",
+   "agua_mes",
+   "ano",
+   "beam",
+   "degrade_flag",
+   "fogo_ano",
+   "fogo_mes",
+   "mapbiomas",
+   "mes",
+   "mes_queima",
+   "meses_desde_fogo",
+   "num_detectedmodes",
+   "quality_flag",
+   "rh50",
+   "rh75",
+   "rh85",
+   "rh95",
+   "rh98",
+   "selected_algorithm",
+   "sensitivity",
+   "solar_elevation"
+  ],
+  "rename": {
+   "ano": "year",
+   "mes": "month",
+   "agua_mes": "water_month",
+   "agua_freq": "water_freq",
+   "fogo_mes": "fire_month",
+   "fogo_ano": "fire_year",
+   "mes_queima": "burn_month",
+   "meses_desde_fogo": "months_since_fire"
+  },
+  "season_by_month": {
+   "1": "rising",
+   "2": "flood",
+   "3": "flood",
+   "4": "flood",
+   "5": "receding",
+   "6": "receding",
+   "7": "dry",
+   "8": "dry",
+   "9": "dry",
+   "10": "dry",
+   "11": "rising",
+   "12": "rising"
+  },
+  "season_group": {
+   "flood": "flood",
+   "receding": "flood",
+   "rising": "dry",
+   "dry": "dry"
+  },
+  "class_names": {
+   "3": "Forest Formation",
+   "4": "Savanna Formation",
+   "5": "Mangrove",
+   "6": "Floodable Forest",
+   "9": "Forest Plantation",
+   "11": "Wetland",
+   "12": "Grassland",
+   "15": "Pasture",
+   "21": "Mosaic of Uses",
+   "24": "Urban Area",
+   "25": "Other non Vegetated",
+   "29": "Rocky Outcrop",
+   "30": "Mining",
+   "33": "River/Lake",
+   "39": "Soybean",
+   "41": "Other Temporary Crops",
+   "48": "Other Perennial Crops",
+   "62": "Cotton"
+  },
+  "block_size": 0.25,
+  "min_sensitivity": 0.95,
+  "floor_threshold": 3.5
+ },
+ "sample": {
+  "subsample_frac": 0.1,
+  "seed": 2026
+ }
+}

@@ -1,0 +1,12 @@
+veg_class,stat,share_converged
+Forest Formation,conv_q50,0.988
+Grassland,conv_q25,0.906
+Grassland,conv_q50,0.992
+Grassland,conv_q75,0.992
+Pasture,conv_q25,0.778
+Pasture,conv_q50,0.972
+Pasture,conv_q75,0.982
+Savanna Formation,conv_q50,0.994
+Wetland,conv_q25,0.05
+Wetland,conv_q50,0.822
+Wetland,conv_q75,0.98
