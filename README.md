@@ -10,7 +10,7 @@ GEDI RH98 has a lower bound (sensor floor) below which returns from short vegeta
 
 ## Pipeline
 
-1. **Extraction (Google Earth Engine).** GEDI L2A v2 monthly rasterized footprints are paired with GPW GSVH, MapBiomas LULC, Water and Fire layers inside the Pantanal (BAP) and exported as CSV tiles. Script: `gee/` (see `gee/README.md`).
+1. **Extraction (Google Earth Engine).** GEDI L2A v2 monthly rasterized footprints are paired with GPW GSVH, MapBiomas LULC, Water and Fire layers inside the Pantanal (BAP) and exported as CSV tiles. Script: `gee/gpw_gedi_extraction_v2.js` (see `gee/README.md`).
 2. **Analysis (Python, `notebooks/gpw_gedi_sbsr27_v2.ipynb`).** Sections of the notebook:
    - quality filters (power beams 5, 6, 8 and 11; algorithm 1) and representativeness;
    - sensor floor `L` over permanent water (median + 2 × 1.4826 MAD);
@@ -51,7 +51,7 @@ environment.yml     Python environment
 
 ## Known limitations
 
-- The Earth Engine script used for the final run (`gpw_gedi_extraction_v2.js`) is pending inclusion; only v1 is in `gee/history/`.
+- The Earth Engine export is a random sample of footprints per month (at most 200,000), not a census; monthly counts do not represent the number of GEDI shots.
 - The extraction uses a study area boundary stored as a private Earth Engine asset; see `gee/README.md`.
 
 ## Citation
